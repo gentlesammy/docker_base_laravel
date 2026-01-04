@@ -1,0 +1,5 @@
+-- simply create a source (src) folder in the root directory and have your laravel project there. Reference is made to the src folder in the docker files
+-- the env folder contains the environment variables for the database (mysql.env)
+-- use values in env/mysql.env to set up your laravel .env
+-- to start the three main services simply use docker compose up -d --build server php mysql
+-- to migrate your table run command: docker compose run --rm artisan migrate 
